@@ -1,14 +1,14 @@
 <div align="center">
-  
+
   <h1>👋 Welcome to my GitHub Profile!</h1>
-  
+
   <p>
     <a href="https://github.com/SalahKhadir">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Backend+%26+DevSecOps+Engineering;Spring+Boot,+FastAPI+%26+CI%2FCD;Oracle+Certified+Cloud+Professional;Available+for+PFE+(Feb+2027)" 
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Backend+%26+DevSecOps+Engineering;Spring+Boot,+FastAPI+%26+CI%2FCD;Oracle+Certified+Cloud+Professional;Available+for+PFE+(Feb+2027)"
            alt="Typing SVG" />
     </a>
   </p>
-  
+
   <p>
     <img src="https://komarev.com/ghpvc/?username=SalahKhadir&label=Profile%20Views&color=2E9EF7&style=flat" alt="Profile Views" />
     <a href="https://www.linkedin.com/in/salah-khadir" target="_blank">
@@ -48,11 +48,25 @@ I am a final-year IT Engineering student at EMSI Rabat specializing in Digital D
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://streak-stats.demolab.com/?user=SalahKhadir&theme=transparent&hide_border=true&ring=2E9EF7&fire=2E9EF7&currStreakLabel=2E9EF7&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=6e7681&timezone=Africa/Casablanca" alt="Salah's Streak Stats"/>
-  
+
+  <a href="https://streak-stats.demolab.com/?user=SalahKhadir&amp;timezone=Africa%2FCasablanca&amp;mode=daily">
+    <img
+      height="180"
+      src="https://streak-stats.demolab.com/?user=SalahKhadir&amp;theme=transparent&amp;hide_border=true&amp;ring=2E9EF7&amp;fire=2E9EF7&amp;currStreakLabel=2E9EF7&amp;sideLabels=e6edf3&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=6e7681&amp;timezone=Africa%2FCasablanca&amp;mode=daily&amp;locale=en"
+      alt="Salah's GitHub Contribution Streak"
+    />
+  </a>
+
   <br/><br/>
-  
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SalahKhadir&layout=compact&bg_color=00000000&title_color=2E9EF7&text_color=e6edf3&hide_border=true" alt="Salah's Top Languages" />
+
+  <a href="https://github.com/SalahKhadir?tab=repositories">
+    <img
+      height="165"
+      src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SalahKhadir&amp;layout=compact&amp;bg_color=00000000&amp;title_color=2E9EF7&amp;text_color=e6edf3&amp;hide_border=true"
+      alt="Salah's Top Languages"
+    />
+  </a>
+
 </div>
 
 <br/>
