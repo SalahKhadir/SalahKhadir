@@ -1,38 +1,44 @@
-<div align="center">
+<table width="100%">
+  <tr>
+    <td width="64%" valign="middle">
+      <sub><code>~/salahkhadir</code> &nbsp;·&nbsp; RABAT, MOROCCO</sub>
+      <h1>Salah KHADIR</h1>
+      <h2>DevOps &amp; Cloud Engineering</h2>
+      <p>I build APIs with Spring Boot and FastAPI, then automate the tests, security checks and deployments that get them into production.</p>
+      <p><strong>Currently building</strong> &nbsp;·&nbsp; <a href="https://github.com/SalahKhadir/sijilmassa-dental">Sijilmassa Dental</a></p>
+      <p><sub>Final-year engineering student at EMSI Rabat</sub></p>
+      <a href="https://www.salahkhadir.codes/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/salah-khadir">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:salah.khadir@outlook.com">Email</a>
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/118304448?v=4" width="180" alt="Salah KHADIR" />
+      <br/><br/>
+      <code>build → scan → deploy</code>
+    </td>
+  </tr>
+</table>
 
-  <h1>👋 Welcome to my GitHub Profile!</h1>
+## Progress so far
 
-  <p>
-    <a href="https://github.com/SalahKhadir">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Backend+%26+DevSecOps+Engineering;Spring+Boot,+FastAPI+%26+CI%2FCD;Oracle+Certified+Cloud+Professional;Available+for+PFE+(Feb+2027)"
-           alt="Typing SVG" />
-    </a>
-  </p>
+<table width="100%">
+  <tr>
+    <td width="33%" align="center"><strong>8th → 2nd</strong><br/><sub>AXA HackShield · Team PPN</sub></td>
+    <td width="34%" align="center"><strong>9 microservices</strong><br/><sub>One GitLab CI/CD pipeline</sub></td>
+    <td width="33%" align="center"><strong>~19% faster</strong><br/><sub>Pipeline runs at Capgemini</sub></td>
+  </tr>
+</table>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=SalahKhadir&label=Profile%20Views&color=2E9EF7&style=flat" alt="Profile Views" />
-    <a href="https://www.linkedin.com/in/salah-khadir" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin&color=2E9EF7" alt="LinkedIn" />
-    </a>
-    <a href="https://www.salahkhadir.codes/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-Visit_My_Site-success?style=flat&logo=googlechrome&logoColor=white&color=2E9EF7" alt="Portfolio" />
-    </a>
-  </p>
-</div>
+- **Dec 2026 · AXA HackShield** — We went from eighth in qualifying to second in the final with Team PPN. Our solution connected Azure DevOps work items to infrastructure deployments.
+- **Sep 2026 · Capgemini Engineering** — I cut pipeline time by letting independent jobs run in parallel with GitLab’s `needs`. Semgrep, Gitleaks and Trivy checked code, secrets and container images.
+- **Jul 2025 · Compagnie Générale Immobilière** — I built a React and FastAPI chatbot that helped HR search CVs and ask questions about candidates.
 
-<br/>
+**Oracle certifications** &nbsp;·&nbsp; OCI DevOps Professional · OCI Architect Professional · Java SE 17 Developer
 
-## 👨‍💻 About Me
+### What I’m building
 
-I am a final-year IT Engineering student at EMSI Rabat specializing in Digital Development and Information Systems. My core focus is on designing resilient backend architectures using Spring Boot and FastAPI, as well as integrating automated DevSecOps pipelines. I am actively seeking an End-of-Studies Internship (PFE) starting in February 2027.
-
-* 🎓 **Education:** I am currently in my final year of the IT and Networks Engineering program at EMSI Rabat. Previously, I earned a Specialized Technician Diploma in Full-Stack Web Development from ISTA (Class Rank: 3rd).
-* 💼 **DevOps & Security Experience:** As a DevOps/DevSecOps Intern at Capgemini Engineering, I designed a GitLab CI/CD pipeline orchestrating 9 generative AI microservices. I also integrated shift-left security controls, including Semgrep, Gitleaks, and Trivy.
-* 🧠 **AI & Full-Stack Experience:** During my internship at CGI, I developed an HR Chatbot using React, FastAPI, and MySQL. This included implementing a RAG pipeline and intent classification for automated CV parsing and candidate matching.
-* 🏆 **Certifications:** I hold certifications as an Oracle Cloud Infrastructure (OCI) DevOps Professional, OCI Architect Professional, and Java SE 17 Developer.
-* 📫 **Contact:** You can reach me at [salah.khadir@outlook.com](mailto:salah.khadir@outlook.com).
-
-<br/>
+| Project | Engineering challenge |
+| :--- | :--- |
+| [**Sijilmassa Dental**](https://github.com/SalahKhadir/sijilmassa-dental) | Let a dentist and receptionist work from two PCs while keeping patient records on the clinic’s local network. |
+| [**MédiaTrace**](https://github.com/SalahKhadir/Deepfake-Detection) | Show where a video looks manipulated by scoring sampled frames and linking each score to a timestamp. |
 
 ## 🛠️ Tech Stack
 
