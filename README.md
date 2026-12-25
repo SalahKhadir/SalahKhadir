@@ -1,21 +1,16 @@
-<table width="100%">
-  <tr>
-    <td width="64%" valign="middle">
-      <sub><code>~/salahkhadir</code> &nbsp;·&nbsp; RABAT, MOROCCO</sub>
-      <h1>Salah KHADIR</h1>
-      <h2>DevOps &amp; Cloud Engineering</h2>
-      <p>I build APIs with Spring Boot and FastAPI, then automate the tests, security checks and deployments that get them into production.</p>
-      <p><strong>Currently building</strong> &nbsp;·&nbsp; <a href="https://github.com/SalahKhadir/sijilmassa-dental">Sijilmassa Dental</a></p>
-      <p><sub>Final-year engineering student at EMSI Rabat</sub></p>
-      <a href="https://www.salahkhadir.codes/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/salah-khadir">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:salah.khadir@outlook.com">Email</a>
-    </td>
-    <td width="36%" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/118304448?v=4" width="180" alt="Salah KHADIR" />
-      <br/><br/>
-      <code>build → scan → deploy</code>
-    </td>
-  </tr>
-</table>
+## Learning log
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=salahkhadir&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118304448%3Fu%3D218b70c9aa35c6ea360c1533b18cef2ff6a90aa6%26v%3D4" alt="Salah KHADIR · GitHub learning log" />
+</p>
+
+**Salah KHADIR** · DevOps & Cloud Engineering · Final-year student at EMSI Rabat
+
+## Currently learning
+
+> I’m learning how to provision infrastructure with Terraform, deploy to Kubernetes and catch security issues before a release.
+
+[Portfolio](https://www.salahkhadir.codes/) · [LinkedIn](https://www.linkedin.com/in/salah-khadir) · [Email](mailto:salah.khadir@outlook.com)
 
 ## Progress so far
 
