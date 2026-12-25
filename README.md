@@ -35,6 +35,11 @@
 | [**Sijilmassa Dental**](https://github.com/SalahKhadir/sijilmassa-dental) | Let a dentist and receptionist work from two PCs while keeping patient records on the clinic’s local network. |
 | [**MédiaTrace**](https://github.com/SalahKhadir/Deepfake-Detection) | Show where a video looks manipulated by scoring sampled frames and linking each score to a timestamp. |
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=salahkhadir&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="Salah KHADIR's pixel studio" />
+</picture>
+
 ## 🛠️ Tech Stack
 
 <div align="center">
