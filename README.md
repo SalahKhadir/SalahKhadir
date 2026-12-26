@@ -16,7 +16,12 @@
 
 ### Tools I use
 
-`Spring Boot` · `FastAPI` · `Docker` · `GitLab CI/CD` · `GitHub Actions` · `Terraform` · `Kubernetes`
+<div align="center">
+  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=java,cs,py,php,js,ts,c,cpp" alt="Languages" /></a><br><br>
+  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=spring,dotnet,fastapi,django,laravel,nodejs,express" alt="Backend" /></a><br><br>
+  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,tailwind,bootstrap,vite,html,css" alt="Frontend" /></a><br><br>
+  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=docker,kubernetes,gitlab,githubactions,terraform,linux,oracle,mysql,mongodb,redis" alt="DevOps & DB" /></a>
+</div>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=salahkhadir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-stack?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="Languages across my public repositories" /></picture>
 
