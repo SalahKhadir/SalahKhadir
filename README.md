@@ -45,5 +45,3 @@
   <a href="https://discord.com/users/lilsall" target="_blank"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" /></a>
   <a href="https://www.instagram.com/salaah_kh" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
 </p>
-
-<p align="center"><sub><a href="https://github.com/SalahKhadir?tab=repositories">All repositories</a> · <a href="https://www.salahkhadir.codes/">Portfolio</a> · <a href="https://icons8.com/">Icons8</a>
