@@ -6,43 +6,13 @@
 
 **Salah KHADIR** · DevOps & Cloud Engineering · Final-year student at EMSI Rabat
 
-## Currently learning
-
-> I’m learning how to provision infrastructure with Terraform, deploy to Kubernetes and catch security issues before a release.
-
 [Portfolio](https://www.salahkhadir.codes/) · [LinkedIn](https://www.linkedin.com/in/salah-khadir) · [Email](mailto:salah.khadir@outlook.com)
-
-## Progress so far
-
-<table width="100%">
-  <tr>
-    <td width="33%" align="center"><strong>8th → 2nd</strong><br/><sub>AXA HackShield · Team PPN</sub></td>
-    <td width="34%" align="center"><strong>9 microservices</strong><br/><sub>One GitLab CI/CD pipeline</sub></td>
-    <td width="33%" align="center"><strong>~19% faster</strong><br/><sub>Pipeline runs at Capgemini</sub></td>
-  </tr>
-</table>
-
-- **Dec 2026 · AXA HackShield** — We went from eighth in qualifying to second in the final with Team PPN. Our solution connected Azure DevOps work items to infrastructure deployments.
-- **Sep 2026 · Capgemini Engineering** — I cut pipeline time by letting independent jobs run in parallel with GitLab’s `needs`. Semgrep, Gitleaks and Trivy checked code, secrets and container images.
-- **Jul 2025 · Compagnie Générale Immobilière** — I built a React and FastAPI chatbot that helped HR search CVs and ask questions about candidates.
-
-**Oracle certifications** &nbsp;·&nbsp; OCI DevOps Professional · OCI Architect Professional · Java SE 17 Developer
 
 ## Commit Metro
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=salahkhadir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-map?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="Salah KHADIR’s repositories mapped by programming language" /></picture>
 
 <sub>Each line is a language I write. Each stop is a project.</sub>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=salahkhadir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-about?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="About Salah KHADIR · Rabat, Morocco" /></picture>
-
-### Four stops worth exploring
-
-For a closer look at deployment, start with [Sijilmassa Dental](https://github.com/SalahKhadir/sijilmassa-dental). The dentist’s PC hosts the app and database. Reception connects through a browser on the clinic’s local network.
-
-<a href="https://github.com/SalahKhadir/Deepfake-Detection"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=0&r=Deepfake-Detection&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=0&r=Deepfake-Detection&mode=dark&v=2026-11-11" width="49%" alt="MédiaTrace — inspect images and video frames for signs of manipulation" /></picture></a> <a href="https://github.com/SalahKhadir/tickethub-monorepo"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=1&r=tickethub-monorepo&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=1&r=tickethub-monorepo&mode=dark&v=2026-11-11" width="49%" alt="TicketHub — track incidents, SLA deadlines and live updates" /></picture></a>
-
-<a href="https://github.com/SalahKhadir/BibloNova"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=2&r=BibloNova&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=2&r=BibloNova&mode=dark&v=2026-11-11" width="49%" alt="BibloNova — explore a digital library with Gemini recommendations" /></picture></a> <a href="https://github.com/SalahKhadir/sijilmassa-dental"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=3&r=sijilmassa-dental&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=3&r=sijilmassa-dental&mode=dark&v=2026-11-11" width="49%" alt="Sijilmassa Dental — manage a dental practice on a local network" /></picture></a>
 
 ### Tools I use
 
