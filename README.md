@@ -46,4 +46,4 @@
   <a href="https://www.instagram.com/salaah_kh" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/SalahKhadir?tab=repositories">All repositories</a> · <a href="https://www.salahkhadir.codes/">Portfolio</a> · <a href="https://icons8.com/">Icons8</a> · Commit Metro by <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub><a href="https://github.com/SalahKhadir?tab=repositories">All repositories</a> · <a href="https://www.salahkhadir.codes/">Portfolio</a> · <a href="https://icons8.com/">Icons8</a>
