@@ -28,54 +28,29 @@
 
 **Oracle certifications** &nbsp;·&nbsp; OCI DevOps Professional · OCI Architect Professional · Java SE 17 Developer
 
-### What I’m building
+## Commit Metro
 
-| Project | Engineering challenge |
-| :--- | :--- |
-| [**Sijilmassa Dental**](https://github.com/SalahKhadir/sijilmassa-dental) | Let a dentist and receptionist work from two PCs while keeping patient records on the clinic’s local network. |
-| [**MédiaTrace**](https://github.com/SalahKhadir/Deepfake-Detection) | Show where a video looks manipulated by scoring sampled frames and linking each score to a timestamp. |
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=salahkhadir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-map?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="Salah KHADIR’s repositories mapped by programming language" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=salahkhadir&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="Salah KHADIR's pixel studio" />
-</picture>
+<sub>Each line is a language I write. Each stop is a project.</sub>
 
-## 🛠️ Tech Stack
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=salahkhadir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-about?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="About Salah KHADIR · Rabat, Morocco" /></picture>
 
-<div align="center">
-  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=java,cs,py,php,js,ts,c,cpp" alt="Languages" /></a><br><br>
-  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=spring,dotnet,fastapi,django,laravel,nodejs,express" alt="Backend" /></a><br><br>
-  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,tailwind,bootstrap,vite,html,css" alt="Frontend" /></a><br><br>
-  <a href="https://github.com/SalahKhadir"><img src="https://skillicons.dev/icons?i=docker,kubernetes,gitlab,githubactions,terraform,linux,oracle,mysql,mongodb,redis" alt="DevOps & DB" /></a>
-</div>
+### Four stops worth exploring
 
-<br/>
+For a closer look at deployment, start with [Sijilmassa Dental](https://github.com/SalahKhadir/sijilmassa-dental). The dentist’s PC hosts the app and database. Reception connects through a browser on the clinic’s local network.
 
-## 📊 GitHub Stats
+<a href="https://github.com/SalahKhadir/Deepfake-Detection"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=0&r=Deepfake-Detection&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=0&r=Deepfake-Detection&mode=dark&v=2026-11-11" width="49%" alt="MédiaTrace — inspect images and video frames for signs of manipulation" /></picture></a> <a href="https://github.com/SalahKhadir/tickethub-monorepo"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=1&r=tickethub-monorepo&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=1&r=tickethub-monorepo&mode=dark&v=2026-11-11" width="49%" alt="TicketHub — track incidents, SLA deadlines and live updates" /></picture></a>
 
-<div align="center">
+<a href="https://github.com/SalahKhadir/BibloNova"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=2&r=BibloNova&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=2&r=BibloNova&mode=dark&v=2026-11-11" width="49%" alt="BibloNova — explore a digital library with Gemini recommendations" /></picture></a> <a href="https://github.com/SalahKhadir/sijilmassa-dental"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=3&r=sijilmassa-dental&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=salahkhadir&i=3&r=sijilmassa-dental&mode=dark&v=2026-11-11" width="49%" alt="Sijilmassa Dental — manage a dental practice on a local network" /></picture></a>
 
-  <a href="https://streak-stats.demolab.com/?user=SalahKhadir&amp;timezone=Africa%2FCasablanca&amp;mode=daily">
-    <img
-      height="180"
-      src="https://streak-stats.demolab.com/?user=SalahKhadir&amp;theme=transparent&amp;hide_border=true&amp;ring=2E9EF7&amp;fire=2E9EF7&amp;currStreakLabel=2E9EF7&amp;sideLabels=e6edf3&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;dates=6e7681&amp;timezone=Africa%2FCasablanca&amp;mode=daily&amp;locale=en"
-      alt="Salah's GitHub Contribution Streak"
-    />
-  </a>
+### Tools I use
 
-  <br/><br/>
+`Spring Boot` · `FastAPI` · `Docker` · `GitLab CI/CD` · `GitHub Actions` · `Terraform` · `Kubernetes`
 
-  <a href="https://github.com/SalahKhadir?tab=repositories">
-    <img
-      height="165"
-      src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SalahKhadir&amp;layout=compact&amp;bg_color=00000000&amp;title_color=2E9EF7&amp;text_color=e6edf3&amp;hide_border=true"
-      alt="Salah's Top Languages"
-    />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=salahkhadir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-stack?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="Languages across my public repositories" /></picture>
 
-</div>
-
-<br/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=salahkhadir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-log?username=salahkhadir&mode=dark&v=2026-11-11" width="100%" alt="My last 26 weeks of GitHub contributions and streaks" /></picture>
 
 ## 📫 Let's Connect
 
@@ -85,3 +60,5 @@
   <a href="https://discord.com/users/lilsall" target="_blank"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" /></a>
   <a href="https://www.instagram.com/salaah_kh" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
 </p>
+
+<p align="center"><sub><a href="https://github.com/SalahKhadir?tab=repositories">All repositories</a> · <a href="https://www.salahkhadir.codes/">Portfolio</a> · Commit Metro by <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
